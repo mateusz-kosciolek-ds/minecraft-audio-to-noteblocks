@@ -1,6 +1,3 @@
-# minecraft-audio-to-noteblocks
-Convert songs into playable Minecraft note block schematics using audio transcription and MIDI processing.
-
 # Minecraft Audio → Noteblocks
 
 Convert audio files into playable Minecraft note block structures.
