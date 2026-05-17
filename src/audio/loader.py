@@ -1,3 +1,7 @@
 import librosa
+import librosa.display
+import matplotlib.pyplot as plt
 
-y, sr = librosa.load("../../data/input/dzwiek.wava")
+def load_audio(path):
+    y, sr = librosa.load(path)
+    return y, sr
